@@ -31,6 +31,7 @@ export const nav = [
   { label: "Beverages", href: "#beverages" },
   { label: "Dessert", href: "#dessert" },
   { label: "Ingredients", href: "#ingredients" },
+  { label: "Reviews", href: "#reviews" },
   { label: "FAQs", href: "#faqs" },
   { label: "Gift Cards", href: "#gift" },
 ] as const;

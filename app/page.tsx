@@ -5,6 +5,7 @@ import { Menu } from "@/components/sections/Menu";
 import { Beverages } from "@/components/sections/Beverages";
 import { Dessert } from "@/components/sections/Dessert";
 import { Ingredients } from "@/components/sections/Ingredients";
+import { GoogleReviews } from "@/components/sections/GoogleReviews";
 import { Faqs } from "@/components/sections/Faqs";
 import { GiftCards } from "@/components/sections/GiftCards";
 import { Reserve } from "@/components/sections/Reserve";
@@ -19,6 +20,7 @@ export default function Page() {
       <Beverages />
       <Dessert />
       <Ingredients />
+      <GoogleReviews />
       <Faqs />
       <GiftCards />
       <Reserve />
